@@ -1,3 +1,36 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+
+// ===== Graph View estilo minimapa de Minecraft =====
+
+@font-face {
+  font-family: 'VT323';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/vt323/v17/pxiKyp0ihIEF2isfFJU.woff2) format('woff2');
+}
+
+.right.sidebar .graph {
+  h3 {
+    font-size: 0 !important;
+
+    &::before {
+      content: "Minimapa";
+      font-family: 'VT323', monospace !important;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+      display: block;
+    }
+  }
+
+  .graph-outer {
+    border: 3px solid #1a1a1a !important;
+    border-radius: 0 !important;
+    background: #2e221b !important;
+    box-shadow:
+      inset 3px 3px 0 rgba(255, 255, 255, 0.18),
+      inset -3px -3px 0 rgba(0, 0, 0, 0.55),
+      4px 4px 0 rgba(0, 0, 0, 0.4) !important;
+  }
+}
